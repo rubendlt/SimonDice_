@@ -1,0 +1,6 @@
+toml
+[libraries]
+# ... existing libraries ...
+androidx-compose-ui = { group = "androidx.compose.ui", name = "ui" }
+# ADD THIS LINE BELOW:
+androidx-compose-runtime-livedata = { group = "androidx.compose.runtime", name = "runtime-livedata" }
